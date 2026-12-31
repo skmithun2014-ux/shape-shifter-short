@@ -1,0 +1,324 @@
+{
+  "title": "Accidental Shape-Shifter",
+  "logline": "A sneeze turns a regular person into random objects — escalating chaos before a date.",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "speed": 1.0,
+  "lead": 0.3,
+  "tail": 0.6,
+  "seed": 42,
+  "style": {
+    "caption": { "size": 50, "y": 0.725, "anim": "pop", "uppercase": false, "color": "#fff", "highlight": "#ffdc1f", "stroke": 9 },
+    "captions": true,
+    "clapBursts": false,
+    "saturate": 1.18,
+    "contrast": 1.06,
+    "vignette": 0.42,
+    "progress": false,
+    "cutSfx": true,
+    "cutGain": 0.25,
+    "blurSamples": 10
+  },
+  "cast": {
+    "hero": { "preset": "kid", "shirt": "#1fbf6a", "pants": "#2b4fb8", "shoes": "#ffffff", "hair": "short", "hairColor": "#2a1a0e", "expr": "smile" },
+    "date": { "preset": "girl", "shirt": "#e8432f", "pants": "#3a3a3a", "shoes": "#ffffff", "hair": "bob", "hairColor": "#2a1a0e", "expr": "happy" }
+  },
+  "shots": [
+    {
+      "set": "plaza",
+      "setOpts": { "stage": false },
+      "mood": "day",
+      "lines": [
+        { "text": "So I sneezed.", "dur": 1.5 },
+        { "text": "Just once.", "dur": 1.0 },
+        { "text": "And suddenly —", "dur": 1.0 },
+        { "text": "I was a *park bench*.", "dur": 1.5 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "bench",
+          "face": "front",
+          "expr": "surprised",
+          "do": [
+            { "do": "vanish", "at": "And suddenly —", "dur": 0.1 },
+            { "do": "appear", "at": "I was a *park bench*.", "dur": 0.1 }
+          ]
+        }
+      },
+      "props": [
+        { "type": "pigeon", "spot": "bench", "yaw": 0, "scale": 0.8 }
+      ],
+      "fx": [
+        { "poof": "hero", "at": "And suddenly —", "sfx": "poof" },
+        { "sfx": "bird_chirp", "at": "I was a *park bench*." }
+      ],
+      "camera": { "on": "hero", "shot": "medium", "angle": "eye", "from": "front-right", "move": "push" },
+      "in": "fade",
+      "out": null
+    },
+    {
+      "set": "plaza",
+      "mood": "day",
+      "lines": [
+        { "text": "A pigeon used me", "dur": 1.5 },
+        { "text": "as a toilet.", "dur": 1.0 },
+        { "text": "Great start.", "dur": 1.2 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "bench",
+          "face": "front",
+          "expr": "disgust",
+          "do": [
+            { "expr": "cringe", "at": "as a toilet." },
+            { "expr": "dead", "at": "Great start." }
+          ]
+        }
+      },
+      "props": [
+        { "type": "pigeon", "at": [0, 1.5, 6.5], "yaw": 180, "scale": 0.8, "move": { "to": [0, 2, 6], "at": "A pigeon used me", "dur": 1.2 } }
+      ],
+      "fx": [
+        { "sfx": "bird_chirp", "at": "A pigeon used me" },
+        { "sfx": "pop_small", "at": "as a toilet." }
+      ],
+      "camera": { "on": "hero", "shot": "medium", "angle": "eye", "from": "front", "move": "push" },
+      "in": "cut"
+    },
+    {
+      "set": "street",
+      "mood": "day",
+      "lines": [
+        { "text": "I panicked.", "dur": 1.0 },
+        { "text": "Tried to run.", "dur": 1.2 },
+        { "text": "Became a *vending machine*.", "dur": 1.5 },
+        { "text": "instead.", "dur": 0.8 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "scared",
+          "do": [
+            { "do": "vanish", "at": "Tried to run.", "dur": 0.1 },
+            { "do": "appear", "at": "Became a *vending machine*.", "dur": 0.1 }
+          ]
+        }
+      },
+      "props": [
+        { "type": "vending", "spot": "center", "yaw": 180, "scale": 1.2 },
+        { "type": "soda_can", "at": [0.3, 1.2, 8], "yaw": 0, "scale": 0.3, "move": { "to": [0.3, 0.5, 8.5], "at": "Became a *vending machine*.", "dur": 0.5 } }
+      ],
+      "fx": [
+        { "poof": "hero", "at": "Tried to run.", "sfx": "poof" },
+        { "sfx": "pop", "at": "Became a *vending machine*." },
+        { "sfx": "boing", "at": "instead." }
+      ],
+      "camera": { "on": "hero", "shot": "medium", "angle": "low", "from": "front-right", "move": "push" },
+      "in": "cut"
+    },
+    {
+      "set": "street",
+      "mood": "day",
+      "lines": [
+        { "text": "Someone bought a Coke", "dur": 1.5 },
+        { "text": "from my face.", "dur": 1.2 },
+        { "text": "I couldn't even complain.", "dur": 1.5 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "blank",
+          "do": [
+            { "expr": "sus", "at": "from my face." },
+            { "expr": "cringe", "at": "I couldn't even complain." }
+          ]
+        }
+      },
+      "props": [
+        { "type": "vending", "spot": "center", "yaw": 180, "scale": 1.2 },
+        { "type": "soda_can", "at": [0.3, 1.2, 8], "scale": 0.3 }
+      ],
+      "fx": [
+        { "sfx": "boing", "at": "Someone bought a Coke" },
+        { "sfx": "pop_small", "at": "from my face." }
+      ],
+      "camera": { "on": "hero", "shot": "close", "angle": "eye", "from": "front", "move": "push" },
+      "in": "cut"
+    },
+    {
+      "set": "plaza",
+      "mood": "day",
+      "lines": [
+        { "text": "Every sneeze,", "dur": 1.0 },
+        { "text": "a new disaster.", "dur": 1.2 },
+        { "text": "*Mailbox.*", "dur": 0.8 },
+        { "text": "*Fire hydrant.*", "dur": 0.8 },
+        { "text": "A literal *trash can.*", "dur": 1.2 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "panic",
+          "do": [
+            { "do": "vanish", "at": "a new disaster.", "dur": 0.1 },
+            { "do": "appear", "at": "*Mailbox.*", "dur": 0.1 },
+            { "do": "vanish", "at": "*Fire hydrant.*", "dur": 0.1 },
+            { "do": "appear", "at": "*Fire hydrant.*", "dur": 0.1 },
+            { "do": "vanish", "at": "A literal *trash can.*", "dur": 0.1 },
+            { "do": "appear", "at": "A literal *trash can.*", "dur": 0.1 }
+          ]
+        }
+      },
+      "props": [
+        { "type": "mailbox", "spot": "center", "yaw": 90, "scale": 1.0 },
+        { "type": "hydrant", "spot": "center", "yaw": 0, "scale": 1.0 },
+        { "type": "trash_can", "spot": "center", "yaw": 45, "scale": 1.0 }
+      ],
+      "fx": [
+        { "poof": "hero", "at": "a new disaster.", "sfx": "poof" },
+        { "sfx": "pop", "at": "*Mailbox.*" },
+        { "sfx": "pop", "at": "*Fire hydrant.*" },
+        { "sfx": "pop", "at": "A literal *trash can.*" },
+        { "shake": 0.15, "at": "*Mailbox.*" },
+        { "shake": 0.15, "at": "*Fire hydrant.*" },
+        { "shake": 0.15, "at": "A literal *trash can.*" }
+      ],
+      "camera": { "on": "hero", "shot": "medium", "angle": "eye", "from": "front-right", "move": "static" },
+      "in": "cut"
+    },
+    {
+      "set": "street",
+      "mood": "day",
+      "lines": [
+        { "text": "My date arrives", "dur": 1.5 },
+        { "text": "in two minutes.", "dur": 1.2 },
+        { "text": "I'm currently a *lamp post*.", "dur": 1.8 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "nervous",
+          "do": [
+            { "do": "vanish", "at": "in two minutes.", "dur": 0.1 },
+            { "do": "appear", "at": "I'm currently a *lamp post*.", "dur": 0.1 }
+          ]
+        }
+      },
+      "props": [
+        { "type": "lamp", "spot": "center", "yaw": 0, "scale": 1.2 },
+        { "type": "phone", "at": [0, 0.5, 7], "yaw": 0, "scale": 0.5 }
+      ],
+      "fx": [
+        { "poof": "hero", "at": "in two minutes.", "sfx": "poof" },
+        { "bulb": "hero", "at": "My date arrives", "sfx": "ding" },
+        { "sfx": "blip", "at": "in two minutes." }
+      ],
+      "camera": { "on": "hero", "shot": "full", "angle": "low", "from": "front", "move": "push" },
+      "in": "cut"
+    },
+    {
+      "set": "street",
+      "mood": "day",
+      "lines": [
+        { "text": "Okay.", "dur": 0.8 },
+        { "text": "Deep breath.", "dur": 1.0 },
+        { "text": "Don't sneeze.", "dur": 1.0 },
+        { "text": "Don't—", "dur": 0.5 },
+        { "text": "*ACHOO!*", "dur": 1.2 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "strain",
+          "do": [
+            { "expr": "strain", "at": "Deep breath." },
+            { "expr": "strain", "at": "Don't sneeze." },
+            { "expr": "strain", "at": "Don't—" },
+            { "do": "vanish", "at": "*ACHOO!*", "dur": 0.1 }
+          ]
+        }
+      },
+      "props": [
+        { "type": "lamp", "spot": "center", "yaw": 0, "scale": 1.2 }
+      ],
+      "fx": [
+        { "shake": 0.2, "at": "Don't sneeze." },
+        { "shake": 0.3, "at": "Don't—" },
+        { "poof": "hero", "at": "*ACHOO!*", "sfx": "poof" },
+        { "shake": 0.4, "at": "*ACHOO!*", "sfx": "impact" }
+      ],
+      "camera": { "on": "hero", "shot": "close", "angle": "eye", "from": "front", "move": "static" },
+      "in": "cut"
+    },
+    {
+      "set": "plaza",
+      "mood": "sunset",
+      "lines": [
+        { "text": "I'm an inflatable", "dur": 1.5 },
+        { "text": "*flamingo.*", "dur": 1.0 },
+        { "text": "She's laughing.", "dur": 1.2 },
+        { "text": "I think we're good.", "dur": 1.5 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "wink",
+          "do": [
+            { "do": "appear", "at": "I'm an inflatable", "dur": 0.1 },
+            { "expr": "love", "at": "She's laughing." }
+          ]
+        },
+        "date": {
+          "spot": "center",
+          "face": "hero",
+          "expr": "laugh",
+          "at": [0, 0, 8]
+        }
+      },
+      "props": [
+        { "type": "flamingo_float", "spot": "center", "yaw": -20, "scale": 1.5 }
+      ],
+      "fx": [
+        { "sparkle": "hero", "at": "I'm an inflatable", "sfx": "sparkle" },
+        { "sfx": "laugh", "at": "She's laughing." },
+        { "glint": "hero", "at": "I think we're good." }
+      ],
+      "camera": { "on": ["hero", "date"], "shot": "full", "angle": "eye", "from": "front-right", "move": "pull" },
+      "in": "cut"
+    },
+    {
+      "set": "studio",
+      "setOpts": { "color": "#1a1a2e" },
+      "mood": "night",
+      "lines": [
+        { "text": "Note to self:", "dur": 1.2 },
+        { "text": "Allergies are a", "dur": 1.0 },
+        { "text": "*superpower* now.", "dur": 1.5 }
+      ],
+      "cast": {
+        "hero": {
+          "spot": "center",
+          "face": "front",
+          "expr": "cool",
+          "do": [
+            { "expr": "wink", "at": "*superpower* now." }
+          ]
+        }
+      },
+      "fx": [
+        { "title": "ALLERGIES = SUPERPOWER", "at": "Note to self:", "dur": 3.5, "style": "card" },
+        { "sfx": "ding", "at": "Note to self:" }
+      ],
+      "camera": { "on": "hero", "shot": "medium", "angle": "eye", "from": "front", "move": "static" },
+      "in": "fade",
+      "out": "fade"
+    }
+  ]
+}

@@ -1,0 +1,718 @@
+{
+ "source": "energy",
+ "lines": [
+  {
+   "text": "So I sneezed.",
+   "start": 0.0,
+   "end": 2.08
+  },
+  {
+   "text": "Just once.",
+   "start": 2.78,
+   "end": 3.52
+  },
+  {
+   "text": "And suddenly \u2014",
+   "start": 3.89,
+   "end": 4.259
+  },
+  {
+   "text": "I was a *park bench*.",
+   "start": 4.259,
+   "end": 4.72
+  },
+  {
+   "text": "A pigeon used me",
+   "start": 5.0,
+   "end": 5.719
+  },
+  {
+   "text": "as a toilet.",
+   "start": 5.719,
+   "end": 6.2
+  },
+  {
+   "text": "Great start.",
+   "start": 6.62,
+   "end": 7.51
+  },
+  {
+   "text": "I panicked.",
+   "start": 7.58,
+   "end": 9.21
+  },
+  {
+   "text": "Tried to run.",
+   "start": 9.58,
+   "end": 10.42
+  },
+  {
+   "text": "Became a *vending machine*.",
+   "start": 10.78,
+   "end": 12.49
+  },
+  {
+   "text": "instead.",
+   "start": 12.56,
+   "end": 14.53
+  },
+  {
+   "text": "Someone bought a Coke",
+   "start": 14.77,
+   "end": 16.068
+  },
+  {
+   "text": "from my face.",
+   "start": 16.068,
+   "end": 16.84
+  },
+  {
+   "text": "I couldn't even complain.",
+   "start": 17.03,
+   "end": 18.32
+  },
+  {
+   "text": "Every sneeze,",
+   "start": 18.59,
+   "end": 19.27
+  },
+  {
+   "text": "a new disaster.",
+   "start": 19.48,
+   "end": 21.72
+  },
+  {
+   "text": "*Mailbox.*",
+   "start": 22.03,
+   "end": 22.8
+  },
+  {
+   "text": "*Fire hydrant.*",
+   "start": 22.93,
+   "end": 23.85
+  },
+  {
+   "text": "A literal *trash can.*",
+   "start": 24.0,
+   "end": 25.58
+  },
+  {
+   "text": "My date arrives",
+   "start": 25.88,
+   "end": 27.53
+  },
+  {
+   "text": "in two minutes.",
+   "start": 27.74,
+   "end": 29.22
+  },
+  {
+   "text": "I'm currently a *lamp post*.",
+   "start": 29.39,
+   "end": 30.86
+  },
+  {
+   "text": "Okay.",
+   "start": 30.96,
+   "end": 31.7
+  },
+  {
+   "text": "Deep breath.",
+   "start": 31.98,
+   "end": 32.84
+  },
+  {
+   "text": "Don't sneeze.",
+   "start": 33.1,
+   "end": 33.48
+  },
+  {
+   "text": "Don't\u2014",
+   "start": 33.74,
+   "end": 34.18
+  },
+  {
+   "text": "*ACHOO!*",
+   "start": 34.38,
+   "end": 34.98
+  },
+  {
+   "text": "I'm an inflatable",
+   "start": 35.32,
+   "end": 36.442
+  },
+  {
+   "text": "*flamingo.*",
+   "start": 36.442,
+   "end": 37.01
+  },
+  {
+   "text": "She's laughing.",
+   "start": 37.2,
+   "end": 38.62
+  },
+  {
+   "text": "I think we're good.",
+   "start": 38.86,
+   "end": 39.61
+  },
+  {
+   "text": "Note to self:",
+   "start": 39.94,
+   "end": 40.84
+  },
+  {
+   "text": "Allergies are a",
+   "start": 41.13,
+   "end": 42.16
+  },
+  {
+   "text": "*superpower* now.",
+   "start": 42.16,
+   "end": 43.19
+  }
+ ],
+ "total": 43.311,
+ "words": [
+  {
+   "w": "So",
+   "start": 0.0,
+   "end": 0.511,
+   "line": 0
+  },
+  {
+   "w": "I",
+   "start": 0.511,
+   "end": 1.004,
+   "line": 0
+  },
+  {
+   "w": "sneezed.",
+   "start": 1.004,
+   "end": 2.08,
+   "line": 0
+  },
+  {
+   "w": "Just",
+   "start": 2.78,
+   "end": 3.15,
+   "line": 1
+  },
+  {
+   "w": "once.",
+   "start": 3.15,
+   "end": 3.52,
+   "line": 1
+  },
+  {
+   "w": "And",
+   "start": 3.89,
+   "end": 3.983,
+   "line": 2
+  },
+  {
+   "w": "suddenly",
+   "start": 3.983,
+   "end": 4.259,
+   "line": 2
+  },
+  {
+   "w": "I",
+   "start": 4.259,
+   "end": 4.345,
+   "line": 3
+  },
+  {
+   "w": "was",
+   "start": 4.345,
+   "end": 4.438,
+   "line": 3
+  },
+  {
+   "w": "a",
+   "start": 4.438,
+   "end": 4.525,
+   "line": 3
+  },
+  {
+   "w": "park",
+   "start": 4.525,
+   "end": 4.621,
+   "line": 3
+  },
+  {
+   "w": "bench.",
+   "start": 4.621,
+   "end": 4.72,
+   "line": 3
+  },
+  {
+   "w": "A",
+   "start": 5.0,
+   "end": 5.115,
+   "line": 4
+  },
+  {
+   "w": "pigeon",
+   "start": 5.115,
+   "end": 5.362,
+   "line": 4
+  },
+  {
+   "w": "used",
+   "start": 5.362,
+   "end": 5.6,
+   "line": 4
+  },
+  {
+   "w": "me",
+   "start": 5.6,
+   "end": 5.719,
+   "line": 4
+  },
+  {
+   "w": "as",
+   "start": 5.719,
+   "end": 5.838,
+   "line": 5
+  },
+  {
+   "w": "a",
+   "start": 5.838,
+   "end": 5.953,
+   "line": 5
+  },
+  {
+   "w": "toilet.",
+   "start": 5.953,
+   "end": 6.2,
+   "line": 5
+  },
+  {
+   "w": "Great",
+   "start": 6.62,
+   "end": 7.065,
+   "line": 6
+  },
+  {
+   "w": "start.",
+   "start": 7.065,
+   "end": 7.51,
+   "line": 6
+  },
+  {
+   "w": "I",
+   "start": 7.58,
+   "end": 7.97,
+   "line": 7
+  },
+  {
+   "w": "panicked.",
+   "start": 7.97,
+   "end": 9.21,
+   "line": 7
+  },
+  {
+   "w": "Tried",
+   "start": 9.58,
+   "end": 9.876,
+   "line": 8
+  },
+  {
+   "w": "to",
+   "start": 9.876,
+   "end": 10.143,
+   "line": 8
+  },
+  {
+   "w": "run.",
+   "start": 10.143,
+   "end": 10.42,
+   "line": 8
+  },
+  {
+   "w": "Became",
+   "start": 10.78,
+   "end": 11.269,
+   "line": 9
+  },
+  {
+   "w": "a",
+   "start": 11.269,
+   "end": 11.496,
+   "line": 9
+  },
+  {
+   "w": "vending",
+   "start": 11.496,
+   "end": 11.993,
+   "line": 9
+  },
+  {
+   "w": "machine.",
+   "start": 11.993,
+   "end": 12.49,
+   "line": 9
+  },
+  {
+   "w": "instead.",
+   "start": 12.56,
+   "end": 14.53,
+   "line": 10
+  },
+  {
+   "w": "Someone",
+   "start": 14.77,
+   "end": 15.288,
+   "line": 11
+  },
+  {
+   "w": "bought",
+   "start": 15.288,
+   "end": 15.568,
+   "line": 11
+  },
+  {
+   "w": "a",
+   "start": 15.568,
+   "end": 15.805,
+   "line": 11
+  },
+  {
+   "w": "Coke",
+   "start": 15.805,
+   "end": 16.068,
+   "line": 11
+  },
+  {
+   "w": "from",
+   "start": 16.068,
+   "end": 16.331,
+   "line": 12
+  },
+  {
+   "w": "my",
+   "start": 16.331,
+   "end": 16.577,
+   "line": 12
+  },
+  {
+   "w": "face.",
+   "start": 16.577,
+   "end": 16.84,
+   "line": 12
+  },
+  {
+   "w": "I",
+   "start": 17.03,
+   "end": 17.228,
+   "line": 13
+  },
+  {
+   "w": "couldn't",
+   "start": 17.228,
+   "end": 17.47,
+   "line": 13
+  },
+  {
+   "w": "even",
+   "start": 17.47,
+   "end": 17.88,
+   "line": 13
+  },
+  {
+   "w": "complain.",
+   "start": 17.88,
+   "end": 18.32,
+   "line": 13
+  },
+  {
+   "w": "Every",
+   "start": 18.59,
+   "end": 19.081,
+   "line": 14
+  },
+  {
+   "w": "sneeze,",
+   "start": 19.081,
+   "end": 19.27,
+   "line": 14
+  },
+  {
+   "w": "a",
+   "start": 19.48,
+   "end": 19.906,
+   "line": 15
+  },
+  {
+   "w": "new",
+   "start": 19.906,
+   "end": 20.364,
+   "line": 15
+  },
+  {
+   "w": "disaster.",
+   "start": 20.364,
+   "end": 21.72,
+   "line": 15
+  },
+  {
+   "w": "Mailbox.",
+   "start": 22.03,
+   "end": 22.8,
+   "line": 16
+  },
+  {
+   "w": "Fire",
+   "start": 22.93,
+   "end": 23.24,
+   "line": 17
+  },
+  {
+   "w": "hydrant.",
+   "start": 23.24,
+   "end": 23.85,
+   "line": 17
+  },
+  {
+   "w": "A",
+   "start": 24.0,
+   "end": 24.248,
+   "line": 18
+  },
+  {
+   "w": "literal",
+   "start": 24.248,
+   "end": 25.029,
+   "line": 18
+  },
+  {
+   "w": "trash",
+   "start": 25.029,
+   "end": 25.314,
+   "line": 18
+  },
+  {
+   "w": "can.",
+   "start": 25.314,
+   "end": 25.58,
+   "line": 18
+  },
+  {
+   "w": "My",
+   "start": 25.88,
+   "end": 26.203,
+   "line": 19
+  },
+  {
+   "w": "date",
+   "start": 26.203,
+   "end": 26.549,
+   "line": 19
+  },
+  {
+   "w": "arrives",
+   "start": 26.549,
+   "end": 27.53,
+   "line": 19
+  },
+  {
+   "w": "in",
+   "start": 27.74,
+   "end": 28.032,
+   "line": 20
+  },
+  {
+   "w": "two",
+   "start": 28.032,
+   "end": 28.334,
+   "line": 20
+  },
+  {
+   "w": "minutes.",
+   "start": 28.334,
+   "end": 29.22,
+   "line": 20
+  },
+  {
+   "w": "I'm",
+   "start": 29.39,
+   "end": 29.594,
+   "line": 21
+  },
+  {
+   "w": "currently",
+   "start": 29.594,
+   "end": 30.227,
+   "line": 21
+  },
+  {
+   "w": "a",
+   "start": 30.227,
+   "end": 30.424,
+   "line": 21
+  },
+  {
+   "w": "lamp",
+   "start": 30.424,
+   "end": 30.642,
+   "line": 21
+  },
+  {
+   "w": "post.",
+   "start": 30.642,
+   "end": 30.86,
+   "line": 21
+  },
+  {
+   "w": "Okay.",
+   "start": 30.96,
+   "end": 31.7,
+   "line": 22
+  },
+  {
+   "w": "Deep",
+   "start": 31.98,
+   "end": 32.396,
+   "line": 23
+  },
+  {
+   "w": "breath.",
+   "start": 32.396,
+   "end": 32.84,
+   "line": 23
+  },
+  {
+   "w": "Don't",
+   "start": 33.1,
+   "end": 33.284,
+   "line": 24
+  },
+  {
+   "w": "sneeze.",
+   "start": 33.284,
+   "end": 33.48,
+   "line": 24
+  },
+  {
+   "w": "Don't",
+   "start": 33.74,
+   "end": 34.18,
+   "line": 25
+  },
+  {
+   "w": "ACHOO!",
+   "start": 34.38,
+   "end": 34.98,
+   "line": 26
+  },
+  {
+   "w": "I'm",
+   "start": 35.32,
+   "end": 35.505,
+   "line": 27
+  },
+  {
+   "w": "an",
+   "start": 35.505,
+   "end": 35.69,
+   "line": 27
+  },
+  {
+   "w": "inflatable",
+   "start": 35.69,
+   "end": 36.442,
+   "line": 27
+  },
+  {
+   "w": "flamingo.",
+   "start": 36.442,
+   "end": 37.01,
+   "line": 28
+  },
+  {
+   "w": "She's",
+   "start": 37.2,
+   "end": 37.673,
+   "line": 29
+  },
+  {
+   "w": "laughing.",
+   "start": 37.673,
+   "end": 38.62,
+   "line": 29
+  },
+  {
+   "w": "I",
+   "start": 38.86,
+   "end": 39.032,
+   "line": 30
+  },
+  {
+   "w": "think",
+   "start": 39.032,
+   "end": 39.229,
+   "line": 30
+  },
+  {
+   "w": "we're",
+   "start": 39.229,
+   "end": 39.419,
+   "line": 30
+  },
+  {
+   "w": "good.",
+   "start": 39.419,
+   "end": 39.61,
+   "line": 30
+  },
+  {
+   "w": "Note",
+   "start": 39.94,
+   "end": 40.247,
+   "line": 31
+  },
+  {
+   "w": "to",
+   "start": 40.247,
+   "end": 40.533,
+   "line": 31
+  },
+  {
+   "w": "self",
+   "start": 40.533,
+   "end": 40.84,
+   "line": 31
+  },
+  {
+   "w": "Allergies",
+   "start": 41.13,
+   "end": 41.756,
+   "line": 32
+  },
+  {
+   "w": "are",
+   "start": 41.756,
+   "end": 41.965,
+   "line": 32
+  },
+  {
+   "w": "a",
+   "start": 41.965,
+   "end": 42.16,
+   "line": 32
+  },
+  {
+   "w": "superpower",
+   "start": 42.16,
+   "end": 42.981,
+   "line": 33
+  },
+  {
+   "w": "now.",
+   "start": 42.981,
+   "end": 43.19,
+   "line": 33
+  }
+ ]
+}
